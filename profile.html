@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Online Book Store - User Profile</title>
+</head>
+<body>
+
+  <!-- ==================== HEADER ==================== -->
+  <header>
+    <table width="100%" cellpadding="5">
+      <tr>
+        <td>
+          <h1>📚 BookHaven</h1>
+          <p><em>Your Online Knowledge Destination</em></p>
+        </td>
+        <td align="right">
+          <input type="text" placeholder="Search books, authors...">
+          <button type="button">Search</button>
+        </td>
+      </tr>
+    </table>
+
+    <!-- Universal 5-Page Navigation Menu -->
+    <nav>
+      <hr>
+      <a href="index.html"><strong>Home</strong></a> |
+      <a href="about.html"><strong>About Us</strong></a> |
+      <a href="catalog.html"><strong>Book Catalogue</strong></a> |
+      <a href="profile.html"><strong>User Profile</strong></a> |
+      <a href="contact.html"><strong>Contact Us</strong></a>
+      <hr>
+    </nav>
+  </header>
+
+  <!-- ==================== MAIN CONTENT ==================== -->
+  <main>
+    <!-- 1. Profile Information Section -->
+    <section>
+      <h2>User Profile</h2>
+      <fieldset>
+        <legend><strong>Personal Information</strong></legend>
+        <form>
+          <table cellpadding="6">
+            <tr>
+              <td><label for="name">Full Name:</label></td>
+              <td><input type="text" id="name" name="name" value="Rahul Sharma"></td>
+            </tr>
+            <tr>
+              <td><label for="email">Email Address:</label></td>
+              <td><input type="email" id="email" name="email" value="rahul.sharma@example.com"></td>
+            </tr>
+            <tr>
+              <td><label for="phone">Phone Number:</label></td>
+              <td><input type="tel" id="phone" name="phone" value="+91 98765 12345"></td>
+            </tr>
+            <tr>
+              <td><label for="address">Shipping Address:</label></td>
+              <td><textarea id="address" name="address" rows="3" cols="32">Hostel 4, Room 202, Engineering College Campus</textarea></td>
+            </tr>
+            <tr>
+              <td></td>
+              <td><button type="submit">Save Changes</button></td>
+            </tr>
+          </table>
+        </form>
+      </fieldset>
+    </section>
+
+    <br>
+
+    <!-- 2. Order History Section -->
+    <section>
+      <h3>My Recent Orders</h3>
+      <table border="1" cellpadding="8" cellspacing="0" width="100%">
+        <thead>
+          <tr bgcolor="#f2f2f2">
+            <th>Order ID</th>
+            <th>Book Title</th>
+            <th>Date</th>
+            <th>Amount</th>
+            <th>Status</th>
+          </tr>
+        </thead>
+        <tbody align="center">
+          <tr>
+            <td>#ORD-2026-01</td>
+            <td>Clean Code</td>
+            <td>10 Nov 2026</td>
+            <td>₹650</td>
+            <td><strong>Delivered</strong></td>
+          </tr>
+          <tr>
+            <td>#ORD-2026-02</td>
+            <td>Atomic Habits</td>
+            <td>12 Nov 2026</td>
+            <td>₹450</td>
+            <td><em>Shipped</em></td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer>
+    <hr>
+    <table width="100%" cellpadding="5">
+      <tr valign="top">
+        <td width="33%">
+          <h4>About BookHaven</h4>
+          <p>A student-friendly online bookstore providing textbooks and reference materials at great discounts.</p>
+        </td>
+        <td width="33%">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="catalog.html">Book Catalogue</a></li>
+            <li><a href="profile.html">User Profile</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </td>
+        <td width="33%">
+          <h4>Contact Us</h4>
+          <p>
+            Email: support@bookhaven.com<br>
+            Phone: +91 98765 43210<br>
+            Address: 123 University Road, Tech Campus
+          </p>
+        </td>
+      </tr>
+    </table>
+    <hr>
+    <p align="center">&copy; 2026 BookHaven Online Book Store. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
