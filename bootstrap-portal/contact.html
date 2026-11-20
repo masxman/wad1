@@ -4,129 +4,72 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>BookHaven - Contact Us</title>
-  <!-- Bootstrap 5 CDN -->
+  <!-- Bootstrap 5 CSS -->
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <!-- Custom CSS3 -->
-  <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-  <!-- HEADER / NAVBAR -->
-  <header>
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
-      <div class="container">
-        <a class="navbar-brand fw-bold" href="index.html">📚 BookHaven</a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navMenu">
-          <ul class="navbar-nav ms-auto">
-            <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-            <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
-            <li class="nav-item"><a class="nav-link" href="catalog.html">Book Catalogue</a></li>
-            <li class="nav-item"><a class="nav-link" href="profile.html">User Profile</a></li>
-            <li class="nav-item"><a class="nav-link active" href="contact.html">Contact Us</a></li>
-          </ul>
-        </div>
-      </div>
-    </nav>
-  </header>
-
-  <!-- MAIN CONTENT: CONTACT US -->
-  <main class="container my-4">
-    <div class="row g-4">
-      <!-- Column 1: Store Information Card -->
-      <div class="col-md-5">
-        <div class="card shadow-sm h-100">
-          <div class="card-header bg-dark text-white">
-            <h5 class="mb-0">📍 Contact Information</h5>
-          </div>
-          <div class="card-body">
-            <p><strong>Campus Address:</strong><br>123 University Road, Tech Campus, Academic Block</p>
-            <p><strong>Phone Support:</strong><br>+91 98765 43210 / 080-2345678</p>
-            <p><strong>Email Address:</strong><br>support@bookhaven.com</p>
-            <p><strong>Hours of Operation:</strong><br>Monday – Saturday: 9:00 AM – 8:00 PM</p>
-            <div class="alert alert-secondary mb-0 small">
-              💡 For urgent semester textbook reservations, visit our campus helpdesk directly!
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Column 2: Feedback Form Component -->
-      <div class="col-md-7">
-        <div class="card shadow-sm h-100">
-          <div class="card-header bg-success text-white">
-            <h5 class="mb-0">✉️ Send Us a Message</h5>
-          </div>
-          <div class="card-body">
-            <form>
-              <div class="row g-2 mb-3">
-                <div class="col-md-6">
-                  <label for="contact-name" class="form-label">Your Name</label>
-                  <input type="text" id="contact-name" class="form-control" required placeholder="Enter full name">
-                </div>
-                <div class="col-md-6">
-                  <label for="contact-email" class="form-label">Your Email</label>
-                  <input type="email" id="contact-email" class="form-control" required placeholder="name@example.com">
-                </div>
-              </div>
-
-              <div class="mb-3">
-                <label for="subject" class="form-label">Subject</label>
-                <select id="subject" class="form-select">
-                  <option value="general">General Inquiry</option>
-                  <option value="order">Order Tracking & Delivery</option>
-                  <option value="bulk">Bulk Student Purchase</option>
-                </select>
-              </div>
-
-              <div class="mb-3">
-                <label for="message" class="form-label">Message</label>
-                <textarea id="message" class="form-control" rows="3" placeholder="How can we help you?"></textarea>
-              </div>
-
-              <button type="submit" class="btn btn-success">Send Message</button>
-            </form>
-          </div>
-        </div>
-      </div>
-    </div>
-  </main>
-
-  <!-- FOOTER -->
-  <footer class="pt-4 pb-2 mt-5">
+  <!-- 1. NAVIGATION BAR -->
+  <nav class="navbar navbar-expand navbar-dark bg-dark">
     <div class="container">
-      <div class="row">
-        <div class="col-md-4 mb-3">
-          <h5>About BookHaven</h5>
-          <p class="small">A student-friendly online bookstore providing textbooks and reference materials at great discounts.</p>
-        </div>
-        <div class="col-md-4 mb-3">
-          <h5>Quick Links</h5>
-          <ul class="list-unstyled">
-            <li><a href="index.html">Home</a></li>
-            <li><a href="about.html">About Us</a></li>
-            <li><a href="catalog.html">Book Catalogue</a></li>
-            <li><a href="profile.html">User Profile</a></li>
-            <li><a href="contact.html">Contact Us</a></li>
-          </ul>
-        </div>
-        <div class="col-md-4 mb-3">
-          <h5>Contact Us</h5>
-          <p class="small">
-            Email: support@bookhaven.com<br>
-            Phone: +91 98765 43210<br>
-            Address: 123 University Road, Tech Campus
-          </p>
-        </div>
-      </div>
-      <hr class="border-secondary">
-      <p class="text-center small mb-0">&copy; 2026 BookHaven Online Book Store. All Rights Reserved.</p>
+      <a class="navbar-brand" href="index.html">BookHaven</a>
+      <ul class="navbar-nav">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+        <li class="nav-item"><a class="nav-link" href="catalog.html">Catalog</a></li>
+        <li class="nav-item"><a class="nav-link" href="profile.html">Profile</a></li>
+        <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+      </ul>
     </div>
-  </footer>
+  </nav>
 
-  <!-- Bootstrap 5 JS Bundle -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- 2. MAIN CONTAINER -->
+  <div class="container mt-4">
+    <h2>Contact Us</h2>
+
+    <!-- 3. CONTACT INFO TABLE -->
+    <table class="table table-bordered table-striped">
+      <thead class="table-dark">
+        <tr>
+          <th>Department</th>
+          <th>Contact Details</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Email Support</td>
+          <td>support@bookhaven.com</td>
+        </tr>
+        <tr>
+          <td>Phone Support</td>
+          <td>+91 98765 43210</td>
+        </tr>
+        <tr>
+          <td>Campus Location</td>
+          <td>123 University Road, Tech Campus</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <!-- 4. SIMPLE CONTACT FORM -->
+    <h3 class="mt-4">Send Us a Message</h3>
+    <form>
+      <div class="mb-3">
+        <label class="form-label">Your Name</label>
+        <input type="text" class="form-control" placeholder="Enter name">
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Your Email</label>
+        <input type="email" class="form-control" placeholder="Enter email">
+      </div>
+      <div class="mb-3">
+        <label class="form-label">Message</label>
+        <textarea class="form-control" rows="3" placeholder="Enter message"></textarea>
+      </div>
+      <!-- BUTTON -->
+      <button type="submit" class="btn btn-success">Send Message</button>
+    </form>
+  </div>
+
 </body>
 </html>
