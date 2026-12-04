@@ -1,0 +1,13 @@
+/* Minimal CSS3 for Lab 2 */
+body {
+  background-color: whitesmoke;
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  color: navy;
+}
+
+tbody tr:hover {
+  background-color: lightgray;
+}

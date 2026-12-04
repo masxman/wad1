@@ -1,20 +1,15 @@
-# Online Book Store Web Portal (WAD Lab)
+# WAD Lab Programs
 
-Static and responsive web portal built for Web Application Development (WAD) laboratory practicals.
+Web Application Development (WAD) laboratory practicals.
 
 ## Directory Structure
 
-- **`basic-html/`**: Pure HTML5 implementation demonstrating semantic structure (`<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<footer>`), tables, and forms without external frameworks.
-- **`bootstrap-portal/`**: Responsive implementation utilizing **Bootstrap 5** components and custom **CSS3** animations/gradients.
+### Program 1: Online Book Store Web Portal
+- **`basic-html/`**: Pure HTML5 implementation demonstrating semantic structure (`<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<footer>`), tables, and forms.
+- **`bootstrap-portal/`**: Responsive implementation utilizing **Bootstrap 5** components (`navbar`, `table`, `btn`, `form-control`) and custom **CSS3** styling across 5 pages (`index.html`, `about.html`, `catalog.html`, `profile.html`, `contact.html`).
 
-## Pages Included
-1. **Home (`index.html`)**: Branding, hero banner, category showcase, and promotional deals.
-2. **About Us (`about.html`)**: Store story, feature highlights, and community statistics.
-3. **Book Catalogue (`catalog.html`)**: Interactive/styled book catalog table with book details, pricing, and action buttons.
-4. **User Profile (`profile.html`)**: User profile management form and recent order history.
-5. **Contact Us (`contact.html`)**: Store contact info and query submission form.
-
-## Technologies Used
-- **HTML5**: Semantic tags (`<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<footer>`, `<fieldset>`, `<legend>`)
-- **CSS3**: Linear gradients, transitions, transforms, box shadows
-- **Bootstrap 5**: Navbar, Grid system (`container`, `row`, `col-*`), Cards, Responsive Tables, Badges, Buttons, Form controls
+### Program 2: Inventory Management System
+- **`inventory-system/`**: Interactive Inventory Management System built with **HTML5**, **CSS3**, **Bootstrap 5**, and **JavaScript** (`index.html`, `style.css`, `script.js`, `inventory.json`).
+  - **Fetch API**: Loads initial stock items from `inventory.json`.
+  - **DOM Manipulation**: Dynamically builds and updates table rows, item counts, and status messages.
+  - **Event Handling**: Handles form submission (`submit`), live `+1`/`Delete` actions, and reload (`click`).
