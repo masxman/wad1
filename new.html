@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Registration Form</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="bootstrap.min.css">
+</head>
+<body>
+
+<div class="container mt-4">
+  <h2>Registration Form</h2>
+
+  <form onsubmit="return validate()" novalidate>
+
+    <label>Name</label>
+    <input type="text" id="name" class="form-control mb-3">
+
+    <label>Email</label>
+    <input type="email" id="email" class="form-control mb-3">
+
+    <label>Password</label>
+    <input type="password" id="password" class="form-control mb-3">
+
+    <label>Mobile Number</label>
+    <input type="text" id="mobile" class="form-control mb-3">
+
+    <label>Date of Birth</label>
+    <input type="date" id="birth" class="form-control mb-3">
+
+    <button type="submit" class="btn btn-primary">
+      Submit
+    </button>
+
+  </form>
+</div>
+
+<script>
+function validate() {
+  var name = document.getElementById("name").value;
+  var email = document.getElementById("email").value;
+  var password = document.getElementById("password").value;
+  var mobile = document.getElementById("mobile").value;
+  var birth = document.getElementById("birth").value;
+
+  if (!/^[A-Za-z ]+$/.test(name) || !name.trim()) {
+    alert("Enter valid name");
+    return false;
+  }
+
+  if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+    alert("Enter valid email");
+    return false;
+  }
+
+  if (!/^.{8,}$/.test(password)) {
+    alert("Password must have at least 8 characters");
+    return false;
+  }
+
+  if (!/^[0-9]{10}$/.test(mobile)) {
+    alert("Enter valid mobile number");
+    return false;
+  }
+
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(birth) ||
+      new Date(birth) > new Date()) {
+    alert("Enter valid date of birth");
+    return false;
+  }
+
+  alert("Registration Successful");
+  return false;
+}
+</script>
+
+</body>
+</html>
