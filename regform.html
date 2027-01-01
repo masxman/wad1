@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registration Form</title>
+  <link href="https://jsdelivr.net" rel="stylesheet">
+</head>
+<body class="container mt-5" style="max-width: 400px;">
+
+  <form onsubmit="return validateForm()">
+    <div class="mb-3">
+      <label class="form-label">Name</label>
+      <input type="text" id="name" class="form-control">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Email</label>
+      <input type="text" id="email" class="form-control">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Password</label>
+      <input type="password" id="password" class="form-control">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Mobile Number</label>
+      <input type="text" id="mobile" class="form-control">
+    </div>
+
+    <div class="mb-3">
+      <label class="form-label">Date of Birth</label>
+      <input type="date" id="dob" class="form-control">
+    </div>
+
+    <button type="submit" class="btn btn-secondary">Submit</button>
+  </form>
+
+  <script>
+    function validateForm() {
+      const name = document.getElementById("name").value;
+      const email = document.getElementById("email").value;
+      const password = document.getElementById("password").value;
+      const mobile = document.getElementById("mobile").value;
+      const dob = document.getElementById("dob").value;
+
+      if (!/^[A-Za-z\s]{3,}$/.test(name)) {
+        alert("Invalid Name (min 3 letters)");
+        return false;
+      }
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+        alert("Invalid Email");
+        return false;
+      }
+      if (!/^(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]{6,}$/.test(password)) {
+        alert("Invalid Password (min 6 chars, at least 1 letter & 1 number)");
+        return false;
+      }
+      if (!/^[6-9]\d{9}$/.test(mobile)) {
+        alert("Invalid Mobile Number (10 digits)");
+        return false;
+      }
+      if (!/^\d{4}-\d{2}-\d{2}$/.test(dob)) {
+        alert("Invalid Date of Birth");
+        return false;
+      }
+
+      alert("Registration Successful!");
+      return true;
+    }
+  </script>
+
+</body>
+</html>
